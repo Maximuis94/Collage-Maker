@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tests and caches
+.coverage
+.pytest_cache/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Generated collages
+output/
+*.pptx
+*.png
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
